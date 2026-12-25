@@ -1,0 +1,8 @@
+{
+  "workflow": "live.yml",
+  "sources": [
+    "i14y.admin.ch"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "17 5 * * 1"
+}
